@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "570390504529",
+    "project_id": "my-note-aaf83",
+    "storage_bucket": "my-note-aaf83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570390504529:android:24188e2c7dea0b009ec470",
+        "android_client_info": {
+          "package_name": "com.example.my_note"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "570390504529-p13kgsvmob9ddf5mlj1j3n4f6rnvatll.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwiyB5cQ4bgEJdXKM0ikmcNVyjpPc0yi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "570390504529-p13kgsvmob9ddf5mlj1j3n4f6rnvatll.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
